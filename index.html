@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tailwind Cards</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="p-[10px] bg-[#f8fbfe]">
+    <!-- Cards Start -->
+    <section class="cards lg:px-[100px] md:px-[20px] lg:py-[100px] md:py-[60px] py-[38px] grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-7 select-none">
+        <div class="wrapper grid gap-7">
+            <div class="card bg-white p-[24px] rounded shadow-[0_0_28px_0_rgba(0,0,0,0.12)] grid items-center">
+                <div class="flex justify-between">
+                    <div class="texts">
+                        <h2 class="text-2xl font-bold mb-2">Address Name #02</h2>
+                        <p class="text-zinc-400">953 Edam Meadows Site 763</p>
+                        <a href="tel:091 234 5828" class="text-zinc-400 duration-300 hover:text-indigo-600">091 234 5828</a>
+                        <form action="" class="mt-4">
+                            <div class="input_group">
+                                <input type="checkbox">
+                                <label for="checkbox" class="text-zinc-400">Address Default</label>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="button mt-4">
+                        <a href="#" class="bg-indigo-600 px-6 py-3 rounded text-white duration-300 hover:bg-indigo-500">Edit</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-white p-[24px] rounded shadow-[0_0_28px_0_rgba(0,0,0,0.12)] grid items-center">
+                <div class="flex justify-between border-b border-zinc-300 pb-[20px] mb-[20px]">
+                    <div class="texts">
+                        <h2 class="text-2xl font-bold mb-2">Order No IB:1369</h2>
+                        <ul class="flex">
+                            <li><p class="text-zinc-400 me-7">Date: 19/06/2017</p></li>
+                            <li class="list-disc text-zinc-400"><p class="text-zinc-400">2 Items</p></li>
+                        </ul>
+                    </div>
+                    <div class="button mt-3">
+                        <a href="#" class="bg-indigo-600 px-2 py-2 rounded text-white duration-300 hover:bg-indigo-500">Delivered</a>
+                    </div>
+                </div>
+                <div class="flex justify-between border-b border-zinc-300 pb-[20px] mb-[20px]">
+                    <div class="texts">
+                        <h2 class="text-2xl font-bold mb-2">Order No IB:2048</h2>
+                        <ul class="flex">
+                            <li><p class="text-zinc-400 me-7">Date: 26/05/2018</p></li>
+                            <li class="list-disc text-zinc-400"><p class="text-zinc-400">2 Items</p></li>
+                        </ul>
+                    </div>
+                    <div class="button mt-3">
+                        <a href="#" class="bg-zinc-300 px-[13px] py-2 rounded text-white cursor-not-allowed">Pending</a>
+                    </div>
+                </div>
+                <div class="flex justify-between">
+                    <div class="texts">
+                        <h2 class="text-2xl font-bold mb-2">Order No IB:2255</h2>
+                        <ul class="flex">
+                            <li><p class="text-zinc-400 me-7">Date: 01/12/2014</p></li>
+                            <li class="list-disc text-zinc-400"><p class="text-zinc-400">2 Items</p></li>
+                        </ul>
+                    </div>
+                    <div class="button mt-3">
+                        <a href="#" class="bg-red-400 px-[18px] py-2 rounded text-white duration-300 hover:bg-red-300">Cancel</a>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-white p-[24px] rounded shadow-[0_0_28px_0_rgba(0,0,0,0.12)] grid grid-cols-3 gap-9 items-center">
+                <div class="item text-center">
+                    <div class="dot rounded-full max-w-[10px] w-[100%] p-3 mx-auto bg-indigo-600"></div>
+                    <h3 class="font-semibold mt-2 text-[18px]">Billing</h3>
+                </div>
+                <div class="item text-center">
+                    <div class="dot rounded-full max-w-[10px] w-[100%] p-3 mx-auto bg-indigo-600"></div>
+                    <h3 class="font-semibold mt-2 text-[18px]">Payment</h3>
+                </div>
+                <div class="item text-center">
+                    <div class="dot rounded-full max-w-[10px] w-[100%] p-2 mx-auto border-4 border-zinc-300"></div>
+                    <h3 class="font-semibold mt-2 text-[18px] text-zinc-300">Comfort</h3>
+                </div>
+            </div>
+        </div>
+        <div class="wrapper grid gap-7">
+            <div class="card bg-indigo-600 p-[24px] rounded shadow-[0_0_28px_0_rgba(0,0,0,0.12)] flex items-center">
+                <div class="image"><img src="images/avatar/1.jpg" class="rounded-full max-w-[84px] w-[100%]" alt=""></div>
+                <div class="texts ms-5 flex items-center">
+                    <div class="wrapper">
+                        <h2 class="text-white font-semibold">JACKSON SCOTT</h2>
+                        <p class="text-gray-200">Balance: $99.56</p>
+                    </div>
+                    <div class="icon text-gray-200 text-2xl ms-[110px]"><i class="fa fa-angle-right" aria-hidden="true"></i></div>
+                </div>
+            </div>
+            <div class="card bg-white p-[24px] rounded shadow-[0_0_28px_0_rgba(0,0,0,0.12)] flex items-center">
+                <div class="image"><img src="images/avatar/2.jpg" class="rounded max-w-[120px] w-[100%]" alt=""></div>
+                <div class="texts ms-5">
+                    <h2 class="font-semibold mb-[66px]">NIKE Sweat-absorbing running T-shirt</h2>
+                    <div class="wrapper flex justify-between items-end">
+                        <div class="flex items-end">
+                            <p class="font-semibold mb-[3px] me-1">$</p>
+                            <p class="text-2xl font-semibold">80.10</p>
+                        </div>
+                        <a href="#" class="icon text-red-400 duration-300 hover:text-red-300"><i class="fa fa-heart" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-white p-[24px] rounded shadow-[0_0_28px_0_rgba(0,0,0,0.12)] grid items-center">
+                <h2 class="text-[18px] font-semibold mb-1">Colors</h2>
+                <div class="flex items-center">
+                    <div class="dot me-5 rounded-full max-w-[10px] w-[100%] p-3 bg-black"></div>
+                    <div class="dot me-5 rounded-full max-w-[10px] w-[100%] p-3 bg-gray-400"></div>
+                    <div class="dot me-5 rounded-full max-w-[10px] w-[100%] p-3 bg-gray-200"></div>
+                    <div class="dot me-5 rounded-full max-w-[10px] w-[100%] p-3 bg-cyan-400"></div>
+                    <div class="dot me-5 rounded-full max-w-[10px] w-[100%] p-3 bg-violet-600"></div>
+                    <div class="dot text-4xl mb-[6px] text-indigo-600"><i class="fa fa-check-circle" aria-hidden="true"></i></div>
+                </div>
+            </div>
+            <div class="card bg-white p-[24px] rounded shadow-[0_0_28px_0_rgba(0,0,0,0.12)] flex items-center">
+                <div class="image"><img src="images/avatar/3.jpg" class="rounded max-w-[120px] w-[100%]" alt=""></div>
+                <div class="texts ms-5">
+                    <h2 class="font-semibold mb-[19px]">England Men's long coat with warm cap</h2>
+                    <div class="flex items-end mb-4">
+                        <p class="font-semibold mb-[3px] me-1">$</p>
+                        <p class="text-2xl font-semibold">19.99</p>
+                    </div>
+                    <a href="#" class="bg-indigo-600 px-6 py-2 rounded text-white duration-300 hover:bg-indigo-500">ADD TO CART</a>
+                </div>
+            </div>
+        </div>
+        <div class="wrapper grid gap-7">
+            <div class="card bg-white p-[30px] rounded shadow-[0_0_28px_0_rgba(0,0,0,0.12)] grid items-center gap-0">
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="font-semibold text-[18px]">Shipping</h2>
+                    <h2 class="font-semibold text-zinc-300 text-[18px]">$9.99</h2>
+                </div>
+                <div class="flex justify-between items-center mb-4">
+                    <h2 class="font-semibold text-[18px]">Sub Total</h2>
+                    <h2 class="font-semibold text-zinc-300 text-[18px]">$60.00</h2>
+                </div>
+                <div class="flex justify-between items-center border-b border-zinc-300 pb-[34px] mb-[34px]">
+                    <h2 class="font-semibold text-[18px]">Total</h2>
+                    <h2 class="font-semibold text-2xl">$69.99</h2>
+                </div>
+                <div class="flex justify-between items-center">
+                    <a href="#" class="text-zinc-400 font-semibold duration-300 hover:text-zinc-300"><i class="fa fa-angle-left text-[18px] me-2" aria-hidden="true"></i> Continue Shopping</a>
+                    <a href="#" class="bg-indigo-600 px-6 py-3 rounded text-white duration-300 hover:bg-indigo-500">CHECK OUT</a>
+                </div>
+            </div>
+            <div class="card bg-white p-[24px] rounded shadow-[0_0_28px_0_rgba(0,0,0,0.12)] flex items-center">
+                <div class="image"><img src="images/avatar/4.jpg" class="rounded-full max-w-[84px] w-[100%]" alt=""></div>
+                <div class="texts ms-5 flex items-center">
+                    <div class="wrapper">
+                        <div class="flex justify-between">
+                            <h2 class="font-semibold">Alma Cohon</h2>
+                            <ul class="stars ms-[90px] flex">
+                                <li class="text-yellow-400"><i class="fa fa-star" aria-hidden="true"></i></li>
+                                <li class="text-yellow-400"><i class="fa fa-star" aria-hidden="true"></i></li>
+                                <li class="text-yellow-400"><i class="fa fa-star" aria-hidden="true"></i></li>
+                                <li class="text-yellow-400"><i class="fa fa-star" aria-hidden="true"></i></li>
+                                <li class="text-zinc-200"><i class="fa fa-star" aria-hidden="true"></i></li>
+                            </ul>
+                        </div>
+                        <p class="text-zinc-400">Free Real Estate Lastings</p>
+                    </div>
+                </div>
+            </div>
+            <div class="card bg-white p-[24px] rounded shadow-[0_0_28px_0_rgba(0,0,0,0.12)] grid items-center">
+                <div class="flex items-center justify-between mb-5">
+                    <h2 class="font-semibold text-[18px]">Limited Edition Adidas Loose Clothing</h2>
+                    <h2 class="text-3xl font-semibold">$80.01</h2>
+                </div>
+                <div class="button mt-4 mb-5">
+                    <a href="#" class="bg-indigo-600 lg:px-[134px] md:px-[96px] px-[76px] py-3 rounded text-white duration-300 hover:bg-indigo-500">ADD TO CART</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Cards End -->
+</body>
+</html>
